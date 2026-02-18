@@ -1,5 +1,5 @@
 import React from 'react';
-import { NavLink, Outlet } from 'react-router-dom';
+import { NavLink, Outlet, Link } from 'react-router-dom';
 import { FileText, PenTool, Eye, CheckCircle } from 'lucide-react';
 
 const AppLayout = () => {
@@ -7,12 +7,12 @@ const AppLayout = () => {
         <div className="flex flex-col min-h-screen bg-white">
             <header className="fixed top-0 left-0 right-0 h-16 bg-white border-b border-gray-100 flex items-center justify-between px-6 z-50">
                 {/* Brand */}
-                <div className="flex items-center gap-2">
+                <Link to="/" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
                     <div className="w-8 h-8 bg-indigo-600 rounded-lg flex items-center justify-center text-white">
                         <FileText className="w-5 h-5" />
                     </div>
                     <span className="font-bold text-gray-900 text-lg tracking-tight">AI Resume Builder</span>
-                </div>
+                </Link>
 
                 {/* Navigation */}
                 <nav className="flex items-center gap-1 bg-gray-50/50 p-1 rounded-xl">
