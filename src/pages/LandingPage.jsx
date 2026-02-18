@@ -41,6 +41,10 @@ const LandingPage = () => {
                     desc="Clean code and structure ensuring you pass the robot screening."
                 />
             </div>
+
+            <footer className="mt-20 text-gray-400 text-sm pb-8">
+                © {new Date().getFullYear()} AI Resume Builder • v1.0.1
+            </footer>
         </div>
     );
 };
